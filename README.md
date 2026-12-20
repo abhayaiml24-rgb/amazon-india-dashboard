@@ -2,7 +2,7 @@
 
 An interactive management dashboard built with **Python, Streamlit and Plotly**. It turns 10,000 Amazon India orders (Jan 2024 – Aug 2026) into clear KPIs, charts and plain-English insights, so a non-technical manager can see how the business is doing at a glance.
 
-**Live demo:** _add your Streamlit Cloud link here_
+**Live demo:** https://amazon-india-dashboard-khn9kjdd4kzekkmmscqs4k.streamlit.app/
 
 ![Overview](screenshots/01_overview_kpis.png)
 
